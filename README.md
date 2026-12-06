@@ -4,8 +4,11 @@ Repository for working with spatial data using PostgreSQL and PostGIS.
 # Post GIS Database Orchestration
 
 **Student:** Anita Thompson
+
 **Course:** GIST 604B – Open Source GIS
+
 **Module:** M4 Post GIS Data Orchestration
+
 **University of Arizona**
 
 ## Project Description
