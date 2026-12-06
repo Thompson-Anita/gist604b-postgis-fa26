@@ -21,7 +21,7 @@ For this repository, we worked with PostgreSQL to work with data in a database. 
 - In Github Codespaces, write queries for various questions
 
 ## How to View / Run
-- View project on Github Pages: 
+- View project on Github Pages: https://github.com/Thompson-Anita/gist604b-postgis-fa26
 
   
 ## Repository Structure
