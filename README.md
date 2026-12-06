@@ -1,10 +1,31 @@
 # GIST 604B – PostGIS
-
 Repository for working with spatial data using PostgreSQL and PostGIS.
 
+# Post GIS Database Orchestration
+
+**Student:** Anita Thompson
+**Course:** GIST 604B – Open Source GIS
+**Module:** M4 Post GIS Data Orchestration
+**University of Arizona**
+
+## Project Description
+For this repository, we worked with PostgreSQL to work with data in a database. The project involved facets of database queries including how to write basic and moderate complexity queries.  
+
+## Tools and Technologies
+- PostgreSQL
+- Codespaces
+
+## What I Did
+- Setup a PostGIS environment
+- Import Shapefiles as spatial datasets
+- In Github Codespaces, write queries for various questions
+
+## How to View / Run
+- View project on Github Pages: 
+
+  
 ## Repository Structure
 
-    .
     ├── README.md
     ├── .devcontainer
     │   ├── devcontainer.json
